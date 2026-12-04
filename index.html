@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Monica · Châu · Huỳnh</title>
+    <meta name="description" content="Monica Châu Huỳnh is a product designer based in Ho Chi Minh City.">
+    <meta name="color-scheme" content="light">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="icon" href="assets/favicon.ico" sizes="any">
+    <link rel="stylesheet" href="styles.css">
+    <script src="constants.js" defer></script>
+    <script src="main.js" defer></script>
+    <script src="spotify.js" defer></script>
+</head>
+
+<body class="home">
+    <a class="skip" href="#main">Skip to content</a>
+
+    <div class="side">
+        <header class="intro">
+            <h1 class="name" data-site-name>Monica · Châu · Huỳnh</h1>
+            <p class="bio" data-site-bio></p>
+        </header>
+        <footer class="place">
+            <p class="spotify"><span id="spotify-label">now playing</span> <span id="spotify-status"></span></p>
+            <p><span data-place>Sài Gòn</span> · <span data-day></span> · <time data-time></time></p>
+        </footer>
+    </div>
+
+    <main id="main">
+        <article class="feature" data-feature>
+            <div class="thumbs" data-thumbs></div>
+            <div class="feature-head">
+                <h2 class="feature-title"><a data-feature-link href="case-study.html"></a></h2>
+                <p class="feature-type" data-feature-type></p>
+            </div>
+            <p class="feature-summary" data-feature-summary></p>
+        </article>
+
+        <div class="rows">
+            <section class="row" aria-labelledby="l-works">
+                <h2 class="label" id="l-works">Work</h2>
+                <ul class="list" data-list="cases"></ul>
+            </section>
+            <section class="row" aria-labelledby="l-play">
+                <h2 class="label" id="l-play">Play</h2>
+                <ul class="list" data-list="playground"></ul>
+            </section>
+            <section class="row" aria-labelledby="l-else">
+                <h2 class="label" id="l-else">Elsewhere</h2>
+                <ul class="list" data-list="elsewhere"></ul>
+            </section>
+        </div>
+
+        <noscript>
+            <p>This page needs JavaScript to list the work. Email: <a
+                    href="mailto:hello@example.com">hello@example.com</a></p>
+        </noscript>
+    </main>
+</body>
+
+</html>
