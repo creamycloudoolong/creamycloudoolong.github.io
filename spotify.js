@@ -71,7 +71,7 @@ function showSpotifyCache() {
   age.className = "spotify-age";
   age.textContent = ` · ${timeAgo(cached.playedAt)}`;
 
-  label.textContent = "listening";
+  label.textContent = "listened to ";
   out.replaceChildren(spotifyLink(cached), age);
   out.dataset.playedAt = cached.playedAt;
 }
@@ -123,7 +123,7 @@ async function showSpotify() {
 
     /* case 1: currently playing */
     if (data.is_playing) {
-      label.textContent = "now playing";
+      label.textContent = "now playing ";
       out.replaceChildren(spotifyLink(cached));
       delete out.dataset.playedAt;
       saveSpotifyCache(cached);

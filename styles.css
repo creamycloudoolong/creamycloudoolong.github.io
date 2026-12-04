@@ -15,7 +15,7 @@
   /* image placeholder */
   --font: "Archivo", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   --pad: clamp(1.25rem, 2.5vw, 2.25rem);
-  --text: 0.72rem;
+  --text: 0.75rem;
   /* 10px */
   --text-title: var(--text);
   color-scheme: light;
@@ -162,11 +162,6 @@ img {
 .place {
   color: var(--muted);
   text-transform: uppercase;
-  letter-spacing: 0.02em;
-}
-
-.place p + p {
-  margin-top: 0.25rem;
 }
 
 .spotify-age {
@@ -188,7 +183,6 @@ main {
 
 .label {
   text-transform: uppercase;
-  letter-spacing: 0.02em;
 }
 
 /* featured case */
@@ -282,7 +276,7 @@ main {
 .list a,
 .list span {
   display: inline-block;
-  padding: 0.1rem 0.1em;
+  padding: 0rem 0.1em;
   margin-inline: -0.45em;
   color: var(--muted);
   text-transform: uppercase;
@@ -551,9 +545,20 @@ label,
 
   .list a,
   .list span {
-    padding: 0.35rem 0.45em;
+    padding: 0rem 0.1em;
   }
 }
+
+.list a::before,
+.list span::before {
+  content: "[  ";
+}
+
+.list a::after,
+.list span::after {
+  content: "  ]";
+}
+
 
 @media (prefers-reduced-motion: reduce) {
   html {
